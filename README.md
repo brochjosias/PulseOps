@@ -2,6 +2,19 @@
 
 O **PulseOps** é uma plataforma SaaS para gestão de negócios, desenvolvida para centralizar operações e facilitar a tomada de decisões. Permite gerenciar pedidos, clientes e produtos, acompanhar indicadores de faturamento e utilizar um Agente de Inteligência Artificial integrado para analisar os dados da empresa.
 
+## 🔑 Credenciais de Acesso para Testes
+
+O ambiente de demonstração possui dados populados e duas contas disponíveis para testar diferentes níveis de acesso.
+
+### Administrador - Acesso Total
+
+### Visitante - Somente Leitura
+
+| Campo  | Credencial               |
+| ------ | ------------------------ |
+| E-mail | `visitante@pulseops.dev` |
+| Senha  | `visitante123`           |
+
 ## 🛠️ Tecnologias Utilizadas
 
 - **Frontend:** Next.js 16 (App Router), React 19, Tailwind CSS 4, ECharts e Radix UI.
@@ -93,19 +106,6 @@ http://localhost:3000
 ```
 
 ---
-
-## 🔑 Credenciais de Acesso para Testes
-
-O ambiente de demonstração possui dados populados e duas contas disponíveis para testar diferentes níveis de acesso.
-
-### Administrador - Acesso Total
-
-### Visitante - Somente Leitura
-
-| Campo  | Credencial               |
-| ------ | ------------------------ |
-| E-mail | `visitante@pulseops.dev` |
-| Senha  | `visitante123`           |
 
 > **Observação:** A conta de visitante possui uma cópia dos dados de produtos e clientes, mas não permite executar ações de criação ou edição. Essas restrições são aplicadas pelo controle de permissões do sistema.
 
